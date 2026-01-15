@@ -1,6 +1,8 @@
 streamlit
 torch
 torchvision.transforms
+models
+Image
 requests
 io
 numpy
