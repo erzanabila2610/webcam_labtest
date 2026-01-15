@@ -1,0 +1,7 @@
+streamlit
+torch
+torchvision.transforms
+requests
+io
+numpy
+pandas 
